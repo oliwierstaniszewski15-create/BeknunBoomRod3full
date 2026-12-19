@@ -1,0 +1,6 @@
+range: 45.0
+damage-radius: 4.0
+health-after-hit: 4.0
+hit-shooter: false
+fire: true
+fire-size: 3

@@ -1,0 +1,14 @@
+name: BeknunBoomRod
+version: 1.2.0
+main: pl.beknun.boomrod.BoomRod
+api-version: '1.21'
+author: Beknun
+description: Jednorazowa wędka z natychmiastową eksplozją, obrażeniami i ogniem 3x3.
+commands:
+  boomrod:
+    description: Daje jednorazową wędkę wybuchową.
+    usage: /boomrod
+    permission: boomrod.give
+permissions:
+  boomrod.give:
+    default: op
